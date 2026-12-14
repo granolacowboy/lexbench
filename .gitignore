@@ -8,3 +8,6 @@ __pycache__/
 # upstream revisions and verified against data/MANIFEST.json; not redistributed here.
 data/legalbench/*.jsonl
 data/legalbench/prompts/
+
+# Local run log, kept out of the public repository.
+state/RUNLOG.md

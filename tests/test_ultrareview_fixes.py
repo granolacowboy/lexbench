@@ -1,7 +1,6 @@
 """Regression tests for the ultrareview findings L1 to L10 on pull request #1.
 
-Each test was written before its fix and run against head e235f92; state/RUNLOG.md records
-which failed there. Every test runs through the mock provider or without a network call.
+Each test was written before its fix and run against head e235f92. Every test runs through the mock provider or without a network call.
 """
 
 from __future__ import annotations

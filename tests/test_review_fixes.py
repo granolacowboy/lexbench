@@ -312,7 +312,6 @@ def test_f10_temperature_per_adapter(tmp_path: Path) -> None:
     assert not {"temperature", "top_p", "top_k"} & set(claude._params(req))
     assert local._body(req)["temperature"] == 0
     assert "temperature" in (REPO / "README.md").read_text(encoding="utf-8")
-    assert "temperature" in (REPO / "docs" / "post-draft.md").read_text(encoding="utf-8")
 
 
 # F12: the test case that repeats an upstream demonstration is excluded and recorded.

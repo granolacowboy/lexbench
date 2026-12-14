@@ -13,8 +13,8 @@ The following paths hold MHSB Solutions material or material derived from it:
 - `data/fragments/` and `data/routing/`: the cases generated from that material;
 - the results derived from them: `results/fragments/`, `results/routing/`,
   `results/raw/fragments/`, `results/raw/routing/`, `results/superseded/fragments/`, and the
-  fragment and routing figures in `results/summary.json`, `results/table.md`, `README.md`
-  and `docs/post-draft.md`.
+  fragment and routing figures in `results/summary.json`, `results/table.md` and
+  `README.md`.
 
 The flag, category and command identifiers that also appear in
 `sources/fragments/templates.yaml` and `sources/routing/` are part of the same material.
